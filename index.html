@@ -1,157 +1,176 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>My Cloud Computing Portfolio</title>
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of an MCA Cloud Computing student interested in cloud and DevOps.">
+  <title>Ruchika Surve | MCA Cloud Computing</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <!-- Navigation -->
-    <nav>
-        <h2>My Portfolio</h2>
-
-        <div class="nav-links">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">RS<span>.</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a class="nav-contact" href="#contact">Contact</a>
+      </div>
     </nav>
+  </header>
 
-    <!-- Home Section -->
-    <section id="home" class="hero">
-
-        <p class="intro">HELLO, WELCOME TO MY PORTFOLIO</p>
-
-        <h1>Hi, I'm Your Name</h1>
-
-        <h2>MCA Student | Cloud Computing</h2>
-
-        <p>
-            I am learning AWS, Python, Docker,
-            Git and DevOps technologies.
-            I am passionate about building
-            and deploying cloud applications.
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> MCA STUDENT · CLOUD COMPUTING</p>
+        <h1>Hi, I'm <span>Ruchika Surve.</span></h1>
+        <h2>Learning to build, deploy and understand cloud-based solutions.</h2>
+        <p class="hero-text">
+          I am pursuing my Master of Computer Applications with a specialization
+          in Cloud Computing. I enjoy learning how applications are developed,
+          managed and made available through cloud platforms.
         </p>
-
-        <a href="#projects" class="btn">
-            View My Projects
-        </a>
-
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">View my projects <span>↗</span></a>
+          <a class="button button-secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="quick-facts">
+          <div><strong>MCA</strong><span>2025–2027</span></div>
+          <div><strong>AWS</strong><span>Hands-on learning</span></div>
+          <div><strong>Cloud</strong><span>Career interest</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="Profile summary">
+        <div class="card-top"><span>PROFILE / 01</span><span class="card-mark">✳</span></div>
+        <div class="avatar">RS</div>
+        <h3>Cloud Computing Learner</h3>
+        <p>Curious about cloud infrastructure, deployment and DevOps practices.</p>
+        <div class="tag-row"><span>AWS</span><span>Python</span><span>Git</span></div>
+        <div class="card-bottom"><span>BASED IN</span><strong>Navi Mumbai, India</strong></div>
+      </aside>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="section">
+    <section class="section section-soft" id="about">
+      <div class="container two-column">
+        <div>
+          <p class="eyebrow">01 / ABOUT ME</p>
+          <h2 class="section-title">A student building skills through practice.</h2>
+        </div>
+        <div class="section-copy">
+          <p>
+            I am an MCA student with a background in Computer Applications and
+            a growing interest in Cloud Computing. I am strengthening my
+            technical foundation through small, practical projects.
+          </p>
+          <p>
+            My current learning focuses on AWS services, basic web development,
+            version control and container tools. I believe in understanding
+            each step instead of using tools without knowing what they do.
+          </p>
+        </div>
+      </div>
+    </section>
 
-        <h2>About Me</h2>
+    <section class="section container" id="education">
+      <p class="eyebrow">02 / EDUCATION</p>
+      <h2 class="section-title">Learning is a continuous process.</h2>
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-date">2025 — 2027 · PURSUING</div>
+          <div>
+            <h3>Master of Computer Applications (MCA)</h3>
+            <p class="muted">Dr. D. Y. Patil Deemed to be University · Navi Mumbai</p>
+            <p>Specialization: Cloud Computing</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-date">COMPLETED</div>
+          <div>
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p class="muted">Marathwada Mitra Mandal College of Commerce · Pune</p>
+            <p>Undergraduate foundation in computer applications and programming.</p>
+          </div>
+        </article>
+      </div>
+    </section>
 
+    <section class="section section-dark" id="skills">
+      <div class="container">
+        <p class="eyebrow">03 / TECHNICAL SKILLS</p>
+        <h2 class="section-title">Tools I am learning and using.</h2>
+        <p class="section-intro">I am developing practical confidence with these technologies. I keep learning and improving through projects.</p>
+        <div class="skill-grid">
+          <article class="skill-card"><span class="skill-number">01</span><h3>Programming</h3><p>Python fundamentals, Java fundamentals, C/C++ basics</p></article>
+          <article class="skill-card"><span class="skill-number">02</span><h3>Web & Database</h3><p>HTML, CSS, SQL, MySQL</p></article>
+          <article class="skill-card"><span class="skill-number">03</span><h3>Cloud</h3><p>AWS S3, CloudFront, EC2 and IAM fundamentals</p></article>
+          <article class="skill-card"><span class="skill-number">04</span><h3>Developer Tools</h3><p>Git, GitHub, VS Code, Docker and Jenkins exposure</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <p class="eyebrow">04 / SELECTED PROJECTS</p>
+      <h2 class="section-title">Learning by building.</h2>
+      <div class="project-grid">
+        <article class="project-card project-featured">
+          <div class="project-meta"><span>01 · CLOUD PROJECT</span><span class="project-icon">☁</span></div>
+          <h3>Cloud-Based Personal Portfolio</h3>
+          <p>
+            Created a simple responsive portfolio and hosted its static files
+            in Amazon S3. Used CloudFront to deliver the website over HTTPS
+            and GitHub to manage the source code.
+          </p>
+          <div class="project-tags"><span>HTML</span><span>CSS</span><span>Amazon S3</span><span>CloudFront</span><span>GitHub</span></div>
+          <div class="project-flow">
+            <span>HTML / CSS</span><b>→</b><span>GitHub</span><b>→</b><span>S3</span><b>→</b><span>CloudFront</span>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-meta"><span>02 · ACADEMIC PROJECT</span><span class="project-icon">▤</span></div>
+          <h3>Dairy Management System</h3>
+          <p>
+            Academic web application project focused on managing dairy-related
+            records and basic operations using PHP and MySQL in a local XAMPP
+            development environment.
+          </p>
+          <div class="project-tags"><span>PHP</span><span>MySQL</span><span>XAMPP</span></div>
+        </article>
+      </div>
+      <p class="project-note">Project descriptions reflect work completed or practised as part of learning. I can explain the tools and workflow used in each project.</p>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container learning-panel">
+        <div>
+          <p class="eyebrow">CURRENT FOCUS</p>
+          <h2 class="section-title">From fundamentals to real-world practice.</h2>
+        </div>
         <p>
-            I am pursuing a Master of Computer
-            Applications (MCA) with a specialization
-            in Cloud Computing.
-
-            I have a foundation in programming
-            and databases and am developing
-            practical skills in AWS and DevOps.
-
-            My goal is to build a career as a
-            Cloud or DevOps Engineer.
+          I am currently improving my AWS, Linux, Git and deployment skills.
+          My goal is to understand how applications move from a developer's
+          computer to a reliable cloud environment.
         </p>
-
-        <p><strong>Education:</strong> MCA – Cloud Computing</p>
-
+      </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="section">
-
-        <h2>Technical Skills</h2>
-
-        <div class="skills-container">
-
-            <div class="skill">Python</div>
-            <div class="skill">Java</div>
-            <div class="skill">SQL</div>
-            <div class="skill">AWS</div>
-            <div class="skill">Docker</div>
-            <div class="skill">Git</div>
-            <div class="skill">GitHub</div>
-            <div class="skill">Jenkins</div>
-
-        </div>
-
+    <section class="section container contact-section" id="contact">
+      <p class="eyebrow">05 / CONTACT</p>
+      <h2 class="section-title">Let's connect.</h2>
+      <p class="section-intro">I am interested in learning opportunities, internships and entry-level roles related to Cloud Computing and DevOps.</p>
+      <div class="contact-links">
+        <a href="https://www.linkedin.com/in/ruchika-surve-a5b92136b/" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a>
+        <a href="https://github.com/ruchikasurve29-code" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+      </div>
     </section>
+  </main>
 
-    <!-- Projects Section -->
-    <section id="projects" class="section">
-
-        <h2>My Projects</h2>
-
-        <div class="project-card">
-            <h3>AWS Cloud Portfolio</h3>
-            <p>
-                A personal portfolio website
-                hosted using AWS cloud services.
-            </p>
-            <p>Technologies: HTML, CSS, S3, CloudFront</p>
-            <p>Status: In Progress</p>
-        </div>
-
-        <div class="project-card">
-            <h3>Dockerized Task Manager</h3>
-            <p>
-                A Python web application packaged
-                and deployed using Docker.
-            </p>
-            <p>Technologies: Python, Flask, Docker, EC2</p>
-            <p>Status: Planned</p>
-        </div>
-
-        <div class="project-card">
-            <h3>Automated CI/CD Pipeline</h3>
-            <p>
-                An automated application deployment
-                workflow using GitHub Actions.
-            </p>
-            <p>Technologies: GitHub Actions, Docker, AWS</p>
-            <p>Status: Planned</p>
-        </div>
-
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section">
-
-        <h2>Contact Me</h2>
-
-        <p>Let's connect and learn together!</p>
-
-        <a href="https://github.com/YOUR_USERNAME"
-           target="_blank">
-            GitHub
-        </a>
-
-        <br><br>
-
-        <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"
-           target="_blank">
-            LinkedIn
-        </a>
-
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 My Cloud Computing Portfolio</p>
-    </footer>
-
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Ruchika Surve</span>
+      <span>Designed and built with HTML & CSS · Hosted on AWS</span>
+    </div>
+  </footer>
 </body>
 </html>
